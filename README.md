@@ -43,8 +43,8 @@ Camera → Resize → Grayscale → Gaussian Blur → |Reference − Frame|
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/muralihari04-afk/Moving-Object-Detection.git
+cd Moving-Object-Detection
 
 # (Optional) create a virtual environment
 python -m venv venv
